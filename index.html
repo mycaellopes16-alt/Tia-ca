@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="MMC Personalizados: personalizados digitais, arquivos em PDF e materiais personalizados. Escolha no catálogo e peça pelo WhatsApp.">
+<meta name="theme-color" content="#2a1840">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="MMC Personalizados">
+<meta property="og:description" content="Personalize suas ideias e transforme seus projetos em realidade.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1840'/%3E%3Ctext x='32' y='42' font-size='24' font-family='Arial' font-weight='800' text-anchor='middle' fill='%23d4af5a'%3EMMC%3C/text%3E%3C/svg%3E">
+<title>MMC Personalizados | Personalize suas ideias</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#inicio" aria-label="MMC Personalizados, início"><span class="mark">MMC</span><span class="brand-name">Personalizados</span></a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal"><a href="#inicio">Início</a><a href="#destaques">Destaques</a><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <a class="btn gold nav-cta" data-wa="pedido" href="#" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+</div></header>
+
+<main id="conteudo">
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <h1>Personalize suas ideias e transforme seus projetos em realidade!</h1>
+    <p>Personalizados digitais, arquivos em PDF e materiais sob medida, com atendimento direto pelo WhatsApp.</p>
+    <div class="actions"><a class="btn gold" href="#catalogo">Conhecer produtos</a><a class="btn ghost" data-wa="equipe" href="#" target="_blank" rel="noopener noreferrer">Falar com a equipe</a></div>
+  </div>
+  <div class="visual" aria-hidden="true">
+    <div class="orb"><span>MMC</span><small>Personalizados</small></div>
+    <span class="chip c1">Arquivos em PDF</span><span class="chip c2">Arte digital</span><span class="chip c3">Sob medida</span>
+  </div>
+</div></section>
+
+<section id="destaques"><div class="wrap">
+  <div class="heading"><h2>Produtos e serviços pensados para você</h2><p>Da ideia ao resultado final, com cuidado em cada etapa.</p></div>
+  <ul class="features">
+    <li><span class="ico" aria-hidden="true">🎨</span><h3>Personalização sob medida</h3><p>Cada projeto ganha a sua identidade, cores e estilo.</p></li>
+    <li><span class="ico" aria-hidden="true">📄</span><h3>Arquivos digitais</h3><p>Materiais em PDF e artes digitais prontos para usar.</p></li>
+    <li><span class="ico" aria-hidden="true">✨</span><h3>Qualidade em cada detalhe</h3><p>Acabamento cuidadoso, do layout à entrega.</p></li>
+    <li><span class="ico" aria-hidden="true">💬</span><h3>Atendimento direto</h3><p>Você conversa com a equipe pelo WhatsApp.</p></li>
+  </ul>
+</div></section>
+
+<section class="catalog" id="catalogo"><div class="wrap">
+  <div class="heading"><h2>Catálogo de produtos e serviços</h2><p>Escolha um item e peça pelo WhatsApp. Valores sujeitos a confirmação no atendimento.</p></div>
+  <div class="tools" role="search">
+    <label class="sr" for="search">Buscar produto</label>
+    <input id="search" type="search" placeholder="Buscar produto ou serviço..." maxlength="60" autocomplete="off">
+  </div>
+  <div class="chips-row" id="chips" role="group" aria-label="Categorias"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="products"></div>
+</div></section>
+
+<section class="about" id="sobre"><div class="wrap about-grid">
+  <div>
+    <h2>Criatividade, personalização e soluções digitais</h2>
+    <p>A MMC Personalizados é uma marca dedicada a transformar ideias em projetos reais. Combinamos criatividade e tecnologia para entregar personalizados digitais, arquivos em PDF e materiais feitos para cada cliente.</p>
+    <ul class="values"><li><b>Qualidade</b> em cada entrega</li><li><b>Criatividade</b> para cada ideia</li><li><b>Compromisso</b> com o combinado</li><li><b>Atendimento</b> próximo e atencioso</li></ul>
+  </div>
+  <div class="steps">
+    <h3>Como fazer seu pedido</h3>
+    <ol><li>Escolha um produto no catálogo.</li><li>Toque em “Quero este produto” ou “Solicitar orçamento”.</li><li>Combine detalhes, valores e prazo pelo WhatsApp.</li></ol>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+  <div class="heading"><h2>Perguntas frequentes</h2></div>
+  <details><summary>Como solicitar um pedido?</summary><p>Escolha o produto no catálogo e toque em “Quero este produto”. Uma conversa no WhatsApp abre já com o item escolhido.</p></details>
+  <details><summary>Como funciona a personalização?</summary><p>Você envia as informações do seu projeto, como nomes, datas, cores e ideias. Nossa equipe cria a arte e você aprova antes da entrega final.</p></details>
+  <details><summary>Como receber os arquivos digitais?</summary><p>Depois que o pedido é combinado e confirmado, enviamos os arquivos pela própria conversa do WhatsApp.</p></details>
+  <details><summary>Como solicitar um orçamento?</summary><p>Toque em “Solicitar orçamento”, descreva o que você precisa e responderemos com valores e prazo.</p></details>
+  <details><summary>Como entrar em contato?</summary><p>Pelo botão de WhatsApp em qualquer parte do site ou pelo nosso Instagram.</p></details>
+</div></section>
+
+<section class="contact" id="contato"><div class="wrap">
+  <h2>Vamos criar algo especial juntos?</h2>
+  <p>Conte sua ideia para a nossa equipe e receba um atendimento direto, sem complicação.</p>
+  <div class="actions center"><a class="btn wa" data-wa="orcamento" href="#" target="_blank" rel="noopener noreferrer">Solicitar orçamento</a><a class="btn ghost" data-wa="equipe" href="#" target="_blank" rel="noopener noreferrer">Falar com a equipe</a><a class="btn ghost" data-ig href="#" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><a class="brand" href="#inicio"><span class="mark">MMC</span><span class="brand-name">Personalizados</span></a><p>Personalize suas ideias e transforme seus projetos em realidade.</p></div>
+  <nav aria-label="Rodapé"><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <div class="foot-contact"><a data-wa="geral" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a><a data-ig href="#" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+</div>
+<div class="wrap copy"><p>© <span id="year"></span> MMC Personalizados. Todos os direitos reservados.</p></div></footer>
+
+<a class="float" data-wa="geral" href="#" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></svg><span>WhatsApp</span>
+</a>
+</body>
+</html>
